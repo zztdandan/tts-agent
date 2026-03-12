@@ -1,0 +1,7 @@
+[submodule "cosyvoice"]
+	path = cosyvoice
+	url = https://github.com/FunAudioLLM/CosyVoice.git
+
+[submodule "tts-roundtrip"]
+	path = tts-roundtrip
+	url = https://github.com/zztdandan/tts-roundtrip.git

@@ -1,0 +1,61 @@
+# ---------- Secrets ----------
+.env
+.env.*
+*.pem
+*.key
+*.token
+
+# ---------- Python cache/build ----------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+# ---------- Virtual envs ----------
+.venv/
+venv/
+ENV/
+
+# ---------- Tooling caches ----------
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.basedpyright/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# ---------- OS / editor ----------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ---------- Runtime outputs / logs ----------
+outputs/
+logs/
+*.log
+*.tmp
+*.bak
+
+# ---------- Data & model artifacts ----------
+models/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.onnx
+*.pt
+*.ckpt
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/

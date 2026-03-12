@@ -1,0 +1,79 @@
+[project]
+name = "tts-playground"
+version = "0.1.0"
+description = "TTS experiments playground with pre-configured CUDA/PyTorch environment"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+   "tts-roundtrip",
+   "torch==2.3.1+cu121",
+   "torchaudio==2.3.1+cu121",
+   "transformers==4.51.3",
+   "accelerate>=0.24.0",
+   "soundfile",
+   "numpy<2.0",
+   "scipy",
+   "jiwer",
+   "faster-whisper",
+   "requests",
+   "huggingface-hub",
+   "pydub",
+   "inflect",
+   "pyyaml",
+   "onnxruntime-gpu",
+   "hydra-core",
+   "omegaconf",
+   "hyperpyyaml>=1.2.3",
+   "modelscope>=1.34.0",
+   "lightning>=2.6.1",
+   "wetext>=0.1.2",
+   "pyworld>=0.3.5",
+   "tensorboard>=2.20.0",
+   "grpcio>=1.78.0",
+   "grpcio-tools>=1.62.3",
+   "fastapi>=0.135.1",
+   "uvicorn>=0.41.0",
+   "conformer>=0.3.2",
+   "diffusers>=0.36.0",
+   "gdown>=5.2.1",
+   "gradio>=6.8.0",
+   "rich>=14.3.3",
+   "wget>=3.2",
+   "openai-whisper>=20250625",
+   "pydantic==2.7.0",
+   "protobuf==4.25",
+   "pyarrow==18.1.0",
+   "librosa==0.10.2",
+   "matplotlib==3.7.5",
+   "networkx==3.1",
+   "onnx==1.16.0",
+   "x-transformers==2.11.24",
+   "setuptools<81",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "basedpyright",
+]
+
+[[tool.uv.index]]
+url = "https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple/"
+default = true
+
+
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+
+
+[tool.uv.sources]
+tts-roundtrip = { path = "tts-roundtrip", editable = true }
+torch = { index = "pytorch" }
+torchaudio = { index = "pytorch" }
+torchvision = { index = "pytorch" }
+
+[tool.pytest.ini_options]
+testpaths = ["tts-roundtrip/tests"]
